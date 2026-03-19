@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartão Virtual Preferenza</title>
+    <style>
+        /* Reseta margens e define o fundo */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0d0e12; /* Cor de fundo escura que combina com o cartão */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            overflow: hidden; /* Impede barras de rolagem desnecessárias */
+        }
+
+        /* Contêiner do cartão, mantém a proporção e centralização */
+        .cartao-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px; /* Largura máxima para não distorcer em telas grandes */
+            height: auto;
+            aspect-ratio: 16 / 10; /* Proporção aproximada da imagem gerada */
+            background-image: url('preferenza_card.png'); /* REFERÊNCIA À SUA IMAGEM SALVA */
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); /* Sombra elegante */
+        }
+
+        /* Estilo para todas as zonas de link */
+        .area-link {
+            position: absolute;
+            cursor: pointer;
+            background-color: transparent; /* Torna as zonas invisíveis */
+            opacity: 0; /* Garante transparência total */
+            display: block;
+            border-radius: 5px; /* Bordas arredondadas sutis */
+        }
+
+        /* POSICIONAMENTO E TAMANHO DAS ZONAS CLICÁVEIS (valores em %) */
+        /* Estes valores foram ajustados para cobrir as áreas dos botões na imagem */
+
+        /* WhatsApp Button Area */
+        #link-whatsapp {
+            top: 56%;
+            left: 10.5%;
+            width: 40%;
+            height: 10%;
+        }
+
+        /* Website Button Area */
+        #link-website {
+            top: 56%;
+            left: 55.5%;
+            width: 40%;
+            height: 10%;
+        }
+
+        /* E-mail Button Area */
+        #link-email {
+            top: 68%;
+            left: 10.5%;
+            width: 40%;
+            height: 10%;
+        }
+
+        /* Instagram Button Area */
+        #link-instagram {
+            top: 68%;
+            left: 55.5%;
+            width: 40%;
+            height: 10%;
+        }
+
+        /* Texto de instrução inferior - para responsividade */
+        .info-interagir {
+            position: absolute;
+            bottom: 3%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 12px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cartao-container">
+    <a href="https://wa.me/5527992994710" target="_blank" class="area-link" id="link-whatsapp" title="Falar no WhatsApp"></a>
+    <a href="https://www.preferenza.com.br" target="_blank" class="area-link" id="link-website" title="Visitar Site"></a>
+    <a href="mailto:comercial@preferenza.com.br" class="area-link" id="link-email" title="Enviar E-mail"></a>
+    <a href="https://www.instagram.com/massaspreferenza/" target="_blank" class="area-link" id="link-instagram" title="Seguir no Instagram"></a>
+</div>
+
+</body>
+</html>
